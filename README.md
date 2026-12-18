@@ -1,36 +1,69 @@
 # HEIC to JPG Converter
 
-Free HEIC to JPG — A lightweight, fast, and macOS-compatible tool that automatically converts HEIC files to JPG.
-The app automatically detects the AirDrop folder, monitors incoming files, and converts them instantly with no user action required.
+**A lightweight, fast, and automatic HEIC to JPG converter for macOS.**
 
-## Features
+Convert HEIC images to JPG effortlessly — including photos received via AirDrop. Automatically detect your AirDrop folder, monitor incoming files, and convert them in real time without any manual intervention.
 
-- Batch convert HEIC files to JPG
-- Automatically detects the AirDrop folder (no configuration needed)
-- Monitors new AirDrop files in real-time and converts them instantly
-- Adjustable output quality (JPG quality level)
-- Folder-based scanning and export
-- Safe error handling — invalid or unreadable files are skipped
-- Fully compatible with macOS
+## ✨ Features
 
-## Download App
+- **Batch Conversion** — Convert multiple HEIC images to JPG at once.
+- **Automatic AirDrop Detection** — Automatically detects your macOS AirDrop folder without requiring configuration.
+- **Real-Time Monitoring** — Watches for incoming AirDrop files and converts them instantly.
+- **Adjustable Image Quality** — Customize JPG output quality to balance image size and quality.
+- **Folder-Based Conversion** — Scan selected folders and export converted images.
+- **Smart Error Handling** — Skips invalid or unreadable files without interrupting the conversion process.
+- **Native macOS Support** — Designed specifically for macOS.
 
-URL: —
+## 🚀 Getting Started
 
-## About
+### Download
 
-This macOS tool provides a fast and reliable way to convert HEIC images — especially those received via AirDrop — into universally supported JPG files.
+Download the latest version from the [Releases](../../releases) page.
 
-Perfect for:
+### Installation
 
-Users who receive many HEIC images via AirDrop
+1. Download the latest macOS release.
+2. Open the downloaded application.
+3. Grant the necessary folder permissions if prompted.
+4. Start converting your HEIC images.
 
-Automating conversion workflows
+## 📸 How It Works
 
-Batch jobs and scripting
+1. The application automatically detects your AirDrop folder.
+2. It monitors the folder for newly received HEIC images.
+3. New images are automatically converted to JPG.
+4. Converted files are saved to the configured output location.
 
-Quick one-off HEIC → JPG operations
+You can also manually select folders for batch conversion.
 
-## Version
+## 🎯 Use Cases
 
-![Version](https://img.shields.io/test?logo=google-chrome&logoColor=white&label=%20&color=yellow)
+- Converting photos received through AirDrop.
+- Making HEIC images compatible with applications that only support JPG.
+- Automating image conversion workflows.
+- Processing multiple images in batch.
+- Quickly converting individual HEIC files.
+
+## 🖥️ Compatibility
+
+- **Platform:** macOS
+- **Input Format:** HEIC / HEIF
+- **Output Format:** JPG / JPEG
+
+## 🛠️ Configuration
+
+Customize the JPG output quality to suit your needs.
+
+The application also supports folder-based scanning and export for greater flexibility.
+
+## 🗺️ Roadmap
+
+- [ ] Automatic startup on macOS login.
+- [ ] Custom output folder selection.
+- [ ] Conversion history and activity logs.
+- [ ] Additional image format support.
+- [ ] Improved conversion performance.
+
+## 📦 Version
+
+![Version](https://img.shields.io/github/v/release/cuneydbolukoglu/heictojpg?label=Latest%20Release&color=blue)
